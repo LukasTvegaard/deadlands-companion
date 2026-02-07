@@ -7,6 +7,8 @@ import { ColtDragoon } from "./ColtDragoon";
 import { ColtPeacemakerDouble } from "./ColtPeacemakerDouble";
 import { ColtPeacemakerSingle } from "./ColtPeacemakerSingle";
 import { ElectricRapier } from "./ElectricRapier";
+import { FlyingCrescent } from "./FlyingCrescent";
+import { FlyingGuillotine } from "./FlyingGuillotine";
 import { GatlingPistol } from "./GatlingPistol";
 import { HastelisWarClub } from "./HastelisWarClub";
 import { HeavyCavalrySword } from "./HeavyCavalrySword";
@@ -29,6 +31,8 @@ export const Weapons: WeaponDetails = {
   [Weapon.ColtPeacemakerSingle]: ColtPeacemakerSingle,
   [Weapon.ColtPeacemakerDouble]: ColtPeacemakerDouble,
   [Weapon.ElectricRapier]: ElectricRapier,
+  [Weapon.FlyingCrescent]: FlyingCrescent,
+  [Weapon.FlyingGuillotine]: FlyingGuillotine,
   [Weapon.GatlingPistol]: GatlingPistol,
   [Weapon.HastelisWarClub]: HastelisWarClub,
   [Weapon.HeavyCavalrySword]: HeavyCavalrySword,
