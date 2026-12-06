@@ -23,10 +23,7 @@ export const getAvailableAnimalForms = (
 ): AnimalFormDetailType[] => {
   return Object.values(AnimalForms)
     .filter((form) => rankToValue(form.rank) <= rankToValue(character.rank))
-    .sort(
-      (a, b) =>
-        a.powerPointCost - b.powerPointCost || a.name.localeCompare(b.name)
-    );
+    .sort((a, b) => a.name.localeCompare(b.name));
 };
 
 export const getActiveShapeChangeEffect = (
