@@ -19,8 +19,6 @@ import { LeMatGrapeshotShotgun } from "./LeMatGrapeshotShotgun";
 import { SwordCane } from "./SwordCane";
 import { Tomahawk } from "./Tomahawk";
 import { UnhallowedBlade } from "./UnhallowedBlade";
-import { FlyingCrescent } from "./FlyingCrescent";
-import { FlyingGuillotine } from "./FlyingGuillotine";
 
 export type WeaponDetails = {
   [key in Weapon]: WeaponDetailType;
@@ -45,8 +43,6 @@ export const Weapons: WeaponDetails = {
   [Weapon.Swordcane]: SwordCane,
   [Weapon.Tomahawk]: Tomahawk,
   [Weapon.UnhallowedBlade]: UnhallowedBlade,
-  [Weapon.FlyingCrescent]: FlyingCrescent,
-  [Weapon.FlyingGuillotine]: FlyingGuillotine
 };
 
 export const WeaponList = Object.values(Weapons);
