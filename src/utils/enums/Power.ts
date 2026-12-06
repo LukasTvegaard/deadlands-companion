@@ -5,6 +5,7 @@ export enum Power {
   BoostLowerTrait = "BoostLowerTrait",
   Burrow = "Burrow",
   Burst = "Burst",
+  Divination = "Divination",
   DrainPowerPoints = "DrainPowerPoints",
   ElementalManipulationEarth = "ElementalManipulationEarth",
   Healing = "Healing",

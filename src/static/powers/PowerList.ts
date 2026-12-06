@@ -6,6 +6,7 @@ import { Bolt } from "./Bolt";
 import { BoostLowerTrait } from "./BoostLowerTrait";
 import { Burrow } from "./Burrow";
 import { Burst } from "./Burst";
+import { Divination } from "./Divination";
 import { DrainPowerPoints } from "./DrainPowerPoints";
 import { ElementalManipulationEarth } from "./ElementalManipulation";
 import { Healing } from "./Healing";
@@ -28,6 +29,7 @@ export const Powers: PowerDetails = {
   [Power.BoostLowerTrait]: BoostLowerTrait,
   [Power.Burrow]: Burrow,
   [Power.Burst]: Burst,
+  [Power.Divination]: Divination,
   [Power.DrainPowerPoints]: DrainPowerPoints,
   [Power.ElementalManipulationEarth]: ElementalManipulationEarth,
   [Power.Healing]: Healing,
