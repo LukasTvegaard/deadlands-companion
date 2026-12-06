@@ -1,5 +1,6 @@
 import { Attribute, DieType, Edge, Rank, Skill } from "../enums";
 import { Weapon } from "../enums/Weapon";
+import { AdvanceData } from "./Advance";
 import { CustomItem } from "./CustomItem";
 import { Effect } from "./Effect";
 import { PotionData } from "./Potion";
@@ -34,4 +35,6 @@ export type Character = {
   customItems?: Record<string, CustomItem>;
   effects?: Effect[];
   temporaryEffects?: Record<string, TemporaryEffect>;
+  advancesEarned?: number;
+  advances?: Record<string, AdvanceData>;
 };

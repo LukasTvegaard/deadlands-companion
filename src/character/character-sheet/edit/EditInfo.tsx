@@ -7,6 +7,8 @@ import { Locations } from "../../../utils/Location";
 import { database } from "../../../utils/firebase/Firebase";
 import { ref, update } from "firebase/database";
 import { Rank } from "../../../utils/enums";
+import { StyledLink } from "../../../shared/StyledLink";
+import { getRankName } from "../../character-logic/AdvanceLogic";
 
 const EditInfoStyle = styled.div`
   display: flex;
@@ -56,6 +58,8 @@ export const EditInfo = () => {
   const [_firstName, setFirstName] = useState(firstName);
   const [_lastName, setLastName] = useState(lastName);
   const [_rank, setRank] = useState(rank);
+  // Once advances are tracked, rank is derived from them.
+  const rankFollowsAdvances = character.advancesEarned !== undefined;
 
   const handleFirstNameChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setFirstName(e.target.value);
@@ -112,18 +116,27 @@ export const EditInfo = () => {
 
         <InputLabel>
           <label htmlFor="rank">Rank</label>
-          <RankSelect
-            id="rank"
-            name="rank"
-            value={_rank}
-            onChange={handleRankChange}
-          >
-            <option value={Rank.Novice}>Novice</option>
-            <option value={Rank.Seasoned}>Seasoned</option>
-            <option value={Rank.Veteran}>Veteran</option>
-            <option value={Rank.Heroic}>Heroic</option>
-            <option value={Rank.Legendary}>Legendary</option>
-          </RankSelect>
+          {rankFollowsAdvances ? (
+            <>
+              <div>{getRankName(rank)}</div>
+              <StyledLink to={Locations.CharacterAdvances.path}>
+                Rank follows advances earned. Change it on the Advances page.
+              </StyledLink>
+            </>
+          ) : (
+            <RankSelect
+              id="rank"
+              name="rank"
+              value={_rank}
+              onChange={handleRankChange}
+            >
+              <option value={Rank.Novice}>Novice</option>
+              <option value={Rank.Seasoned}>Seasoned</option>
+              <option value={Rank.Veteran}>Veteran</option>
+              <option value={Rank.Heroic}>Heroic</option>
+              <option value={Rank.Legendary}>Legendary</option>
+            </RankSelect>
+          )}
         </InputLabel>
         {showSaveButton ? (
           <Button

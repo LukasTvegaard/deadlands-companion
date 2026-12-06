@@ -22,6 +22,7 @@ export const CharacterMenu = () => {
 
         <IndexLink to="gear" label={"Gear"} />
         <IndexLink to="edges" label={"Edges & Hindrances"} />
+        <IndexLink to="advances" label={"Advances"} />
       </Index>
     </Page>
   );

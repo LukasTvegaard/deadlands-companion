@@ -12,4 +12,6 @@ export interface EdgeDetailType extends Effecting {
   stat_requirements: StatRequirement[];
   skill_requirements: SkillRequirement[];
   edge_requirements: Edge[];
+  /** Edges can only be taken once unless this is set. */
+  repeatable?: "unlimited" | "once_per_rank";
 }

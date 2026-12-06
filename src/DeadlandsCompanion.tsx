@@ -44,6 +44,7 @@ import { HindranceDetailPage } from "./codex/Hindrances/HindranceDetailPage";
 import { EditPartyMoney } from "./party/EditPartyMoney";
 import { Potions } from "./character/potions/Potions";
 import { CharacterContext } from "./CharacterContext";
+import { AdvancesPage } from "./character/advances/AdvancesPage";
 
 const Layout = ({ isDM }: { isDM?: boolean }) => {
   useScrollRestoration();
@@ -96,6 +97,7 @@ export const DeadlandsCompanion = ({
               <Route path="resource" element={<EditResources />} />
             </Route>
             <Route path="edges" element={<EdgesAndHindrances />} />
+            <Route path="advances" element={<AdvancesPage />} />
             <Route path="weapons" element={<Weapons />} />
             <Route path="powers" element={<Powers />} />
             <Route path="potions" element={<Potions />} />

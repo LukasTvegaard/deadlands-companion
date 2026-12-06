@@ -19,5 +19,6 @@ export const NewPower: EdgeDetailType = {
   stat_requirements: StatRequirements,
   skill_requirements: SkillRequirements,
   edge_requirements: EdgeRequirements,
+  repeatable: "unlimited",
   effects: [],
 };

@@ -6,6 +6,7 @@ export enum LocationKey {
   CharacterEdgeHindrance = "CharacterEdgeHindrance",
   CharacterWeapon = "CharacterWeapon",
   CharacterPower = "CharacterPower",
+  CharacterAdvances = "CharacterAdvances",
   CodexMenu = "CodexMenu",
   EdgePage = "EdgePage",
   HindrancePage = "HindrancePage",
@@ -42,6 +43,10 @@ export const Locations: Record<LocationKey, Location> = {
   [LocationKey.CharacterPower]: {
     path: `/character/powers`,
     name: "Powers",
+  },
+  [LocationKey.CharacterAdvances]: {
+    path: `/character/advances`,
+    name: "Advances",
   },
   [LocationKey.CodexMenu]: { path: "/codex", name: "Codex" },
   [LocationKey.EdgePage]: { path: "/codex/edges", name: "Edges" },
