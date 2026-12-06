@@ -25,6 +25,8 @@ import {
 import { characterHasEdge } from "../../static/edges/EdgeUtil";
 import { Spacer } from "../../shared/Spacer";
 import { CharacterContext } from "../../CharacterContext";
+import { ShapeChangeForm } from "./ShapeChangeForm";
+import { getActiveAnimalForm } from "../../static/animal-forms/AnimalFormUtil";
 
 const GroupContainer = styled.div`
   display: grid;
@@ -46,6 +48,12 @@ export const CharacterSheet = () => {
   return (
     <Page pageName="Character Sheet" prevLocation={Locations.CharacterMenu}>
       <InfoAndResources />
+      {getActiveAnimalForm(character) ? (
+        <>
+          <ShapeChangeForm />
+          <Spacer />
+        </>
+      ) : null}
       <ListTile title={"Derived Stats"}>
         <DerivedStatsContainer>
           <SingleValueRow

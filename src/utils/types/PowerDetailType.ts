@@ -32,6 +32,7 @@ export interface PowerVariantUtility extends PowerVariantBase {
   duration: number;
   extensionPowerPointCost?: number;
   addTargetPowerPointCost?: number;
+  selectsAnimalForm?: boolean; // Casting opens a picker; the form decides the cost
   notes: string;
 }
 

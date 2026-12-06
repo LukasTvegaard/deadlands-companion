@@ -41,3 +41,14 @@ export const tickTemporaryEffectDuration = (
     }
   );
 };
+
+export const removeTemporaryEffect = (
+  characterKey: string,
+  temporaryEffectName: string
+) => {
+  const db = database();
+  return set(
+    ref(db, `${getBaseRoute(characterKey)}/${temporaryEffectName}`),
+    null
+  );
+};

@@ -28,6 +28,12 @@ import { Attribute, Edge } from "../../utils/enums";
 import { dieTypeToValue } from "../../utils/enums/DieType";
 import { rankToValue } from "../../utils/enums/Rank";
 import { SelectTargetsModal } from "./SelectTargetsModal";
+import { SelectAnimalFormModal } from "./SelectAnimalFormModal";
+import { addTemporaryEffect } from "../../services/temporary-effects-service";
+import {
+  SHAPE_CHANGE_DURATION,
+  SHAPE_CHANGE_EFFECT_NAME,
+} from "../../static/animal-forms/AnimalFormUtil";
 
 const VariantStyle = styled.div`
   background-color: ${Theme.Surface[300]};
@@ -167,6 +173,7 @@ export const PowerVariants = ({
 }: PowerVariantProps) => {
   const [selectTargetsModalVariant, setSelectTargetsModalVariant] =
     useState<PowerVariant | null>(null);
+  const [isSelectingAnimalForm, setIsSelectingAnimalForm] = useState(false);
 
   const character = useContext(CharacterContext);
   const spellcastingSkill = getSpellcastingSkill(character);
@@ -186,6 +193,31 @@ export const PowerVariants = ({
               powerPointCost,
               isWeirdScientist,
             );
+          }}
+        />
+      ) : null}
+      {isSelectingAnimalForm ? (
+        <SelectAnimalFormModal
+          currentPowerPoints={getCurrentPowerPoints(
+            character,
+            powerDetail,
+            isWeirdScientist,
+          )}
+          onClose={() => setIsSelectingAnimalForm(false)}
+          onCast={(form) => {
+            activatePower(
+              character,
+              powerDetail,
+              form.powerPointCost,
+              isWeirdScientist,
+            );
+            // Fixed name, so casting again replaces any current form
+            addTemporaryEffect(character.id, {
+              name: SHAPE_CHANGE_EFFECT_NAME,
+              duration: SHAPE_CHANGE_DURATION,
+              isHarmful: false,
+              shapeChangeForm: form.key,
+            });
           }}
         />
       ) : null}
@@ -265,17 +297,23 @@ export const PowerVariants = ({
                 <ButtonWrapper>
                   <div>
                     <Button
-                      text={`Cast (${variant.powerPointCost} PP)`}
+                      text={
+                        isUtilityPower(variant) && variant.selectsAnimalForm
+                          ? `Cast (${variant.powerPointCost}+ PP)`
+                          : `Cast (${variant.powerPointCost} PP)`
+                      }
                       onClick={() =>
-                        isUtilityPower(variant) &&
-                        variant.addTargetPowerPointCost
-                          ? setSelectTargetsModalVariant(variant)
-                          : activatePower(
-                              character,
-                              powerDetail,
-                              variant.powerPointCost,
-                              isWeirdScientist,
-                            )
+                        isUtilityPower(variant) && variant.selectsAnimalForm
+                          ? setIsSelectingAnimalForm(true)
+                          : isUtilityPower(variant) &&
+                              variant.addTargetPowerPointCost
+                            ? setSelectTargetsModalVariant(variant)
+                            : activatePower(
+                                character,
+                                powerDetail,
+                                variant.powerPointCost,
+                                isWeirdScientist,
+                              )
                       }
                       disabled={
                         !powerHasPowerPoints(
