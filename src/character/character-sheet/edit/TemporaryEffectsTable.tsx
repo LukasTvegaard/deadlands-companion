@@ -5,6 +5,7 @@ import { TextElement } from "../../../shared/text/Text";
 import { Theme } from "../../../Theme";
 import { TemporaryEffect } from "../../../utils/types/TemporaryEffect";
 import { tickTemporaryEffectDuration } from "../../../services/temporary-effects-service";
+import { getTemporaryEffectLabel } from "../../../static/animal-forms/AnimalFormUtil";
 
 const EffectPill = styled.div<{ $isHarmful: boolean }>(({ $isHarmful }) => ({
   backgroundColor: $isHarmful ? Theme.Health : Theme.Stamina,
@@ -41,8 +42,8 @@ export const TemporaryEffectsTable: React.FC<Props> = ({
           <tr key={temporaryEffect.name + temporaryEffect.duration}>
             <td className="item-name">
               <EffectPill $isHarmful={temporaryEffect.isHarmful}>
-                <TextElement title={temporaryEffect.name}>
-                  {temporaryEffect.name}
+                <TextElement title={getTemporaryEffectLabel(temporaryEffect)}>
+                  {getTemporaryEffectLabel(temporaryEffect)}
                 </TextElement>
               </EffectPill>
             </td>
