@@ -5,7 +5,8 @@ import { AnimalFormDetailType } from "../../utils/types/AnimalFormDetailType";
 export const SpiderGiant: AnimalFormDetailType = {
   key: AnimalForm.SpiderGiant,
   name: "Spider, Giant",
-  description: "Giant spiders are about the size of large dogs and live in nests of 1d6+2 arachnids.",
+  description:
+    "Giant spiders are about the size of large dogs and live in nests of 1d6+2 arachnids.",
   rank: Rank.Seasoned,
   powerPointCost: 4,
   attributes: {
@@ -42,7 +43,8 @@ export const SpiderGiant: AnimalFormDetailType = {
     },
     {
       name: "Webbing",
-      description: "The spiders can cast webs from their thorax that are the size of Small Burst Templates. This is a Shooting roll with a range of 3/6/12. Anything in the web must cut or break their way free (Toughness 7). Webbed characters can still fight, but all physical actions are at -4.",
+      description:
+        "The spiders can cast webs from their thorax that are the size of Small Burst Templates. This is a Shooting roll with a range of 3/6/12. Anything in the web must cut or break their way free (Toughness 7). Webbed characters can still fight, but all physical actions are at -4.",
     },
   ],
 };

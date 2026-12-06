@@ -5,7 +5,8 @@ import { AnimalFormDetailType } from "../../utils/types/AnimalFormDetailType";
 export const SharkGreatWhite: AnimalFormDetailType = {
   key: AnimalForm.SharkGreatWhite,
   name: "Shark, Great White",
-  description: "Great whites, 18 to 25 feet long. Larger specimens surely exist.",
+  description:
+    "Great whites, 18 to 25 feet long. Larger specimens surely exist.",
   rank: Rank.Legendary,
   powerPointCost: 7,
   attributes: {
@@ -35,11 +36,13 @@ export const SharkGreatWhite: AnimalFormDetailType = {
     },
     {
       name: "Hardy",
-      description: "The creature does not suffer a wound from being Shaken twice.",
+      description:
+        "The creature does not suffer a wound from being Shaken twice.",
     },
     {
       name: "Large",
-      description: "Attackers add +2 to their attack rolls when attacking a great white due to its large size.",
+      description:
+        "Attackers add +2 to their attack rolls when attacking a great white due to its large size.",
     },
     {
       name: "Size +4",

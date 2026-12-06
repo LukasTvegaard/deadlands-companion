@@ -5,7 +5,8 @@ import { AnimalFormDetailType } from "../../utils/types/AnimalFormDetailType";
 export const AlligatorCrocodile: AnimalFormDetailType = {
   key: AnimalForm.AlligatorCrocodile,
   name: "Alligator/Crocodile",
-  description: "Alligators and crocs are staples of most pulp-genre adventure games. These statistics represent an average specimen of either species.",
+  description:
+    "Alligators and crocs are staples of most pulp-genre adventure games. These statistics represent an average specimen of either species.",
   rank: Rank.Veteran,
   powerPointCost: 5,
   attributes: {
@@ -39,7 +40,8 @@ export const AlligatorCrocodile: AnimalFormDetailType = {
     },
     {
       name: "Rollover",
-      description: "Both gators and crocs are notorious for grasping their prey in their vice-like jaws and rolling over and over with their flailing victims in their mouth. If one of these large amphibians hits with a raise, it causes an extra 2d4 rollover damage to its prey in addition to its regular Strength damage.",
+      description:
+        "Both gators and crocs are notorious for grasping their prey in their vice-like jaws and rolling over and over with their flailing victims in their mouth. If one of these large amphibians hits with a raise, it causes an extra 2d4 rollover damage to its prey in addition to its regular Strength damage.",
     },
   ],
 };

@@ -6,11 +6,12 @@ import { TemporaryEffect } from "../../utils/types/TemporaryEffect";
 import { AnimalForms } from "./AnimalFormList";
 
 // Only one Shape Change can be active at a time, so the temporary effect uses
-// a fixed name (it doubles as the Firebase key, and some form names contain "/").
+// a fixed name. The name doubles as the Firebase key, and some form names
+// contain "/", so they cannot be used in it.
 export const SHAPE_CHANGE_EFFECT_NAME = "Shape Change";
 export const SHAPE_CHANGE_DURATION = 10; // 1 minute = 10 rounds
 
-export const getAnimalFormDetail = (
+export const getAnimalFormDetailByKey = (
   key: AnimalForm | undefined
 ): AnimalFormDetailType | undefined => {
   if (key) {
@@ -37,7 +38,7 @@ export const getActiveShapeChangeEffect = (
 export const getActiveAnimalForm = (
   character: Character
 ): AnimalFormDetailType | undefined => {
-  return getAnimalFormDetail(
+  return getAnimalFormDetailByKey(
     getActiveShapeChangeEffect(character)?.shapeChangeForm
   );
 };

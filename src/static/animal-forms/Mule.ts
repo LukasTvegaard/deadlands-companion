@@ -5,7 +5,8 @@ import { AnimalFormDetailType } from "../../utils/types/AnimalFormDetailType";
 export const Mule: AnimalFormDetailType = {
   key: AnimalForm.Mule,
   name: "Mule",
-  description: "Mules are a cross between a donkey and a horse, and are usually used to haul heavy goods or pull wagons.",
+  description:
+    "Mules are a cross between a donkey and a horse, and are usually used to haul heavy goods or pull wagons.",
   rank: Rank.Veteran,
   powerPointCost: 5,
   attributes: {
@@ -33,7 +34,8 @@ export const Mule: AnimalFormDetailType = {
     },
     {
       name: "Ornery",
-      description: "Mules are contrary creatures. Characters must subtract 1 from their Riding rolls when riding them.",
+      description:
+        "Mules are contrary creatures. Characters must subtract 1 from their Riding rolls when riding them.",
     },
     {
       name: "Size +2",

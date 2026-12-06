@@ -30,7 +30,8 @@ export const Bull: AnimalFormDetailType = {
     },
     {
       name: "Gore",
-      description: "Bulls charge maneuver to gore their opponents with their long horns. If they can move at least 6\" before attacking, they add +4 to their damage total.",
+      description:
+        "Bulls charge maneuver to gore their opponents with their long horns. If they can move at least 6\" before attacking, they add +4 to their damage total.",
     },
     {
       name: "Size +2",

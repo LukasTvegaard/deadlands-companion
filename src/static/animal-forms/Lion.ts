@@ -5,7 +5,8 @@ import { AnimalFormDetailType } from "../../utils/types/AnimalFormDetailType";
 export const Lion: AnimalFormDetailType = {
   key: AnimalForm.Lion,
   name: "Lion",
-  description: "The kings of the jungle are fierce predators, particularly in open grassland where their prey cannot seek refuge.",
+  description:
+    "The kings of the jungle are fierce predators, particularly in open grassland where their prey cannot seek refuge.",
   rank: Rank.Veteran,
   powerPointCost: 5,
   attributes: {
@@ -30,7 +31,8 @@ export const Lion: AnimalFormDetailType = {
     },
     {
       name: "Improved Frenzy",
-      description: "Lions may make two Fighting attacks each action at no penalty.",
+      description:
+        "Lions may make two Fighting attacks each action at no penalty.",
     },
     {
       name: "Low Light Vision",
@@ -38,7 +40,8 @@ export const Lion: AnimalFormDetailType = {
     },
     {
       name: "Pounce",
-      description: "Lions often pounce on their prey to best bring their mass and claws to bear. It can leap 1d6\" to gain +4 to its attack and damage. Its Parry is reduced by -2 until its next action when performing the maneuver however.",
+      description:
+        "Lions often pounce on their prey to best bring their mass and claws to bear. It can leap 1d6\" to gain +4 to its attack and damage. Its Parry is reduced by -2 until its next action when performing the maneuver however.",
     },
     {
       name: "Size +2",

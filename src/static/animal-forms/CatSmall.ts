@@ -5,7 +5,8 @@ import { AnimalFormDetailType } from "../../utils/types/AnimalFormDetailType";
 export const CatSmall: AnimalFormDetailType = {
   key: AnimalForm.CatSmall,
   name: "Cat, Small",
-  description: "An ordinary house cat, the sort that might be a familiar for a spellcaster or an alternate form for the shape change power.",
+  description:
+    "An ordinary house cat, the sort that might be a familiar for a spellcaster or an alternate form for the shape change power.",
   rank: Rank.Novice,
   powerPointCost: 3,
   attributes: {
@@ -27,7 +28,8 @@ export const CatSmall: AnimalFormDetailType = {
   specialAbilities: [
     {
       name: "Acrobat",
-      description: "+2 to Agility rolls to perform acrobatic maneuvers; +1 to Parry if unencumbered.",
+      description:
+        "+2 to Agility rolls to perform acrobatic maneuvers; +1 to Parry if unencumbered.",
     },
     {
       name: "Bite/Claw",

@@ -5,7 +5,8 @@ import { AnimalFormDetailType } from "../../utils/types/AnimalFormDetailType";
 export const DogWolf: AnimalFormDetailType = {
   key: AnimalForm.DogWolf,
   name: "Dog/Wolf",
-  description: "Large attack dogs, such as Rottweilers and Doberman Pinschers, as well as wolves, hyenas, and the like.",
+  description:
+    "Large attack dogs, such as Rottweilers and Doberman Pinschers, as well as wolves, hyenas, and the like.",
   rank: Rank.Seasoned,
   powerPointCost: 4,
   attributes: {
@@ -34,7 +35,8 @@ export const DogWolf: AnimalFormDetailType = {
     },
     {
       name: "Go for the Throat",
-      description: "Dogs instinctively go for an opponent's soft spots. With a raise on its attack roll, it hits the target's most weakly armored location.",
+      description:
+        "Dogs instinctively go for an opponent's soft spots. With a raise on its attack roll, it hits the target's most weakly armored location.",
     },
     {
       name: "Size -1",

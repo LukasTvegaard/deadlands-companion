@@ -5,7 +5,8 @@ import { AnimalFormDetailType } from "../../utils/types/AnimalFormDetailType";
 export const HorseWar: AnimalFormDetailType = {
   key: AnimalForm.HorseWar,
   name: "Horse, War",
-  description: "War horses are large beasts trained for aggression. They are trained to fight with both hooves, either to their front or their rear.",
+  description:
+    "War horses are large beasts trained for aggression. They are trained to fight with both hooves, either to their front or their rear.",
   rank: Rank.Heroic,
   powerPointCost: 6,
   attributes: {
@@ -34,7 +35,8 @@ export const HorseWar: AnimalFormDetailType = {
     },
     {
       name: "Size +3",
-      description: "Warhorses are large creatures bred for their power and stature.",
+      description:
+        "Warhorses are large creatures bred for their power and stature.",
     },
   ],
 };

@@ -5,7 +5,8 @@ import { AnimalFormDetailType } from "../../utils/types/AnimalFormDetailType";
 export const BearLarge: AnimalFormDetailType = {
   key: AnimalForm.BearLarge,
   name: "Bear, Large",
-  description: "Large bears covers grizzlies, kodiaks, and massive polar bears.",
+  description:
+    "Large bears covers grizzlies, kodiaks, and massive polar bears.",
   rank: Rank.Heroic,
   powerPointCost: 6,
   attributes: {
@@ -27,7 +28,8 @@ export const BearLarge: AnimalFormDetailType = {
   specialAbilities: [
     {
       name: "Bear Hug",
-      description: "Bears don't actually \"hug\" their victims, but they do attempt to use their weight to pin their prey and rend it with their claws and teeth. A bear that hits with a raise has pinned his foe. The opponent may only attempt to escape the \"hug\" on his action, which requires a raise on an opposed Strength roll.",
+      description:
+        "Bears don't actually \"hug\" their victims, but they do attempt to use their weight to pin their prey and rend it with their claws and teeth. A bear that hits with a raise has pinned his foe. The opponent may only attempt to escape the \"hug\" on his action, which requires a raise on an opposed Strength roll.",
     },
     {
       name: "Claws",
@@ -35,7 +37,8 @@ export const BearLarge: AnimalFormDetailType = {
     },
     {
       name: "Size +2",
-      description: "These creatures can stand up to 8' tall and weigh over 1000 pounds.",
+      description:
+        "These creatures can stand up to 8' tall and weigh over 1000 pounds.",
     },
   ],
 };

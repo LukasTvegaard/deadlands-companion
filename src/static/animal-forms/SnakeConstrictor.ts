@@ -30,7 +30,8 @@ export const SnakeConstrictor: AnimalFormDetailType = {
     },
     {
       name: "Constrict",
-      description: "These creatures bite when they succeed at a Fighting roll, and entangle when they succeed with a raise. The round they entangle and each round thereafter, they cause damage to their prey equal to Str+d6. The prey may attempt to escape on his action by getting a raise on an opposed Strength roll.",
+      description:
+        "These creatures bite when they succeed at a Fighting roll, and entangle when they succeed with a raise. The round they entangle and each round thereafter, they cause damage to their prey equal to Str+d6. The prey may attempt to escape on his action by getting a raise on an opposed Strength roll.",
     },
   ],
 };

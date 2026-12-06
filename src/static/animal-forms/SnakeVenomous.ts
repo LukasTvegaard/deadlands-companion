@@ -5,7 +5,8 @@ import { AnimalFormDetailType } from "../../utils/types/AnimalFormDetailType";
 export const SnakeVenomous: AnimalFormDetailType = {
   key: AnimalForm.SnakeVenomous,
   name: "Snake, Venomous",
-  description: "Taipans, cobras, and similar medium-sized snakes with extremely deadly poison.",
+  description:
+    "Taipans, cobras, and similar medium-sized snakes with extremely deadly poison.",
   rank: Rank.Novice,
   powerPointCost: 3,
   attributes: {
@@ -34,15 +35,18 @@ export const SnakeVenomous: AnimalFormDetailType = {
     },
     {
       name: "Quick",
-      description: "Snakes may discard Action Cards of 5 or lower and draw another. They must keep the replacement card, however.",
+      description:
+        "Snakes may discard Action Cards of 5 or lower and draw another. They must keep the replacement card, however.",
     },
     {
       name: "Size -2",
-      description: "Most venomous snakes are 4-6' in length, but only a few inches thick.",
+      description:
+        "Most venomous snakes are 4-6' in length, but only a few inches thick.",
     },
     {
       name: "Small",
-      description: "Anyone attacking a snake must subtract 2 from his attack rolls.",
+      description:
+        "Anyone attacking a snake must subtract 2 from his attack rolls.",
     },
   ],
 };

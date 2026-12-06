@@ -5,7 +5,8 @@ import { AnimalFormDetailType } from "../../utils/types/AnimalFormDetailType";
 export const DireWolf: AnimalFormDetailType = {
   key: AnimalForm.DireWolf,
   name: "Dire Wolf",
-  description: "Dire wolves are very large and feral wolves. They may be found roaming in packs in the deepest, darkest woods.",
+  description:
+    "Dire wolves are very large and feral wolves. They may be found roaming in packs in the deepest, darkest woods.",
   rank: Rank.Veteran,
   powerPointCost: 5,
   attributes: {
@@ -31,7 +32,8 @@ export const DireWolf: AnimalFormDetailType = {
     },
     {
       name: "Go for the Throat",
-      description: "Wolves instinctively go for an opponent's soft spots. With a raise on its attack roll, it hits the target's most weakly armored location.",
+      description:
+        "Wolves instinctively go for an opponent's soft spots. With a raise on its attack roll, it hits the target's most weakly armored location.",
     },
     {
       name: "Fleet-Footed",

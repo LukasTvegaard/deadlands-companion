@@ -5,7 +5,8 @@ import { AnimalFormDetailType } from "../../utils/types/AnimalFormDetailType";
 export const HorseRiding: AnimalFormDetailType = {
   key: AnimalForm.HorseRiding,
   name: "Horse, Riding",
-  description: "Riding horses are medium-sized animals that manage a good compromise between speed and carrying capacity.",
+  description:
+    "Riding horses are medium-sized animals that manage a good compromise between speed and carrying capacity.",
   rank: Rank.Veteran,
   powerPointCost: 5,
   attributes: {
