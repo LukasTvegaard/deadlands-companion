@@ -42,3 +42,9 @@ export const getActiveAnimalForm = (
     getActiveShapeChangeEffect(character)?.shapeChangeForm
   );
 };
+
+// Display label for a temporary effect; Shape Change effects include the form.
+export const getTemporaryEffectLabel = (effect: TemporaryEffect): string => {
+  const form = getAnimalFormDetailByKey(effect.shapeChangeForm);
+  return form ? `${effect.name}: ${form.name}` : effect.name;
+};

@@ -2,6 +2,7 @@ import { styled } from "styled-components";
 import { TemporaryEffect } from "../utils/types/TemporaryEffect";
 import { Theme } from "../Theme";
 import { TextElement } from "./text/Text";
+import { getTemporaryEffectLabel } from "../static/animal-forms/AnimalFormUtil";
 
 const EffectPill = styled.div<{ $isHarmful: boolean }>(({ $isHarmful }) => ({
   display: "flex",
@@ -30,7 +31,7 @@ type Props = {
 export const TemporaryEffectIndicator: React.FC<Props> = ({ tempEffect }) => {
   return (
     <EffectPill $isHarmful={tempEffect.isHarmful}>
-      <TextElement>{tempEffect.name}</TextElement>
+      <TextElement>{getTemporaryEffectLabel(tempEffect)}</TextElement>
       <DurationBubble>{tempEffect.duration}</DurationBubble>
     </EffectPill>
   );
